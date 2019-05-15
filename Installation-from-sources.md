@@ -15,6 +15,6 @@ Check install with `gdal-config --version`
 `pip install -r requirements.txt`  
 6. Build UI files  
 Launch `scripts/buildUI.sh`  
-7. Launch app  
+7. Launch the app  
 `cd src`  
 `python main.py`
