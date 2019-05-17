@@ -5,19 +5,21 @@ To override this, set an environment variable [PYTHONUSERBASE](https://docs.pyth
 `sudo add-apt-repository -y ppa:ubuntugis/ppa && sudo apt update`  
 `sudo apt-get install -y libgdal-dev gdal-bin`  
 Check install with `gdal-config --version`  
-For Windows, download GDAL core and Python bindings from [http://www.gisinternals.com/release.php](http://www.gisinternals.com/release.php)
+For Windows, download GDAL core and Python bindings from [http://www.gisinternals.com/release.php](http://www.gisinternals.com/release.php). It is critical that your Python interpreter was the same bitness (e.g. x32, x64), as GDAL.
 3. Create a virtual environment  
 `python3 -m pip install virtualenv --user` - if you don't have one installed already  
 `python3 -m virtualenv venv`  
 Launch activate script in venv/bin or venv/Scripts for you platform (for Linux `source venv/bin/activate`)
 3. Install numpy first  
 `pip install numpy`  
-4. Then install gdal for python  
-``pip install --global-option=build_ext --global-option="-I/usr/include/gdal" GDAL==`gdal-config --version` ``
-5. After that install requirements   
+If you are going to use a wheel for the next step, you probably should get a numpy wheel from the same source
+4. Then install gdal for python.  
+``pip install --global-option=build_ext --global-option="-I/usr/include/gdal" GDAL==`gdal-config --version` ``  
+Or using [a wheel](https://www.lfd.uci.edu/~gohlke/pythonlibs/#gdal) with `pip install <gdal file>.whl`
+5. After that install all the requirements   
 `pip install -r requirements.txt`  
 6. Build UI files  
-Launch `scripts/buildUI.sh`  
+Launch `scripts/buildUI.sh` (or `scripts/buildUI.bat`) 
 7. Launch the app  
 `cd src`  
 `python main.py`
