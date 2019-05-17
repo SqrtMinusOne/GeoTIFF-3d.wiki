@@ -16,8 +16,8 @@ Launch activate script in venv/bin or venv/Scripts for you platform (for Linux `
 If you are going to use a wheel for the next step, you probably should get a numpy wheel from the same source
 4. Then install gdal for python.  
 ``pip install --global-option=build_ext --global-option="-I<path to gdal libraries>" GDAL==`gdal-config --version` `` 
-For Linux path to GDAL is usually `/usr/include/gdal`
-Or using [a wheel](https://www.lfd.uci.edu/~gohlke/pythonlibs/#gdal) with `pip install <gdal file>.whl`
+For Linux path to GDAL is usually `/usr/include/gdal`  
+Perhaps using [a wheel](https://www.lfd.uci.edu/~gohlke/pythonlibs/#gdal) with `pip install <gdal file>.whl` is an easier option
 5. After that install all the requirements   
 `pip install -r requirements.txt`  
 You may be required to set an environment variable GDAL_VERSION  
