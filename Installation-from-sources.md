@@ -22,8 +22,8 @@ Perhaps using [a wheel](https://www.lfd.uci.edu/~gohlke/pythonlibs/#gdal) with `
 `pip install -r requirements.txt`  
 You may be required to set an environment variable GDAL_VERSION  
 `export GDAL_VERSION=<gdal version>` (for Windows `set GDAL_VERSION=<gdal version>`)  
-You also probably won't be able to install fiona, rasterio and other gdal-dependent stuff on Windows. To overcome that you can do a install with `--global-option="-I<path to gdal libraries>"` or use wheels ([fiona](https://www.lfd.uci.edu/~gohlke/pythonlibs/#fiona), [rasterio](https://www.lfd.uci.edu/~gohlke/pythonlibs/#rasterio)) once again.  
-The setup must be completed with code 0 in order to work.
+You also probably won't be able to install fiona, rasterio and other gdal-dependent stuff on Windows. To overcome that you can do a install with `--global-option="-I<path to gdal libraries>"` or use wheels ([fiona](https://www.lfd.uci.edu/~gohlke/pythonlibs/#fiona), [rasterio](https://www.lfd.uci.edu/~gohlke/pythonlibs/#rasterio), [shapely](https://www.lfd.uci.edu/~gohlke/pythonlibs/#shapely)) once again.  
+The setup must be completed with code 0 in order to work.  
 6. Build UI files  
 Launch `scripts/buildUI.sh` (or `scripts/buildUI.bat`) 
 7. Launch the app  
