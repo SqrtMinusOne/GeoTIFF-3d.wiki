@@ -2,7 +2,7 @@
 `sudo add-apt-repository -y ppa:ubuntugis/ppa && sudo apt update`  
 `sudo apt-get install -y libgdal-dev gdal-bin`  
 Check install with `gdal-config --version`  
-For Windows, download GDAL core and Python bindings from (http://www.gisinternals.com/release.php)[http://www.gisinternals.com/release.php)
+For Windows, download GDAL core and Python bindings from [http://www.gisinternals.com/release.php](http://www.gisinternals.com/release.php)
 2. Install python >= 3.6 interpreter ([https://www.python.org/downloads/](https://www.python.org/downloads/)). If you are crazy enough to install all the stuff on Windows, add the interpreter to PATH.  
 3. Create a virtual environment  
 `python3 -m pip install virtualenv --user` - if you don't have one installed already  
