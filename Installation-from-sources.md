@@ -18,6 +18,8 @@ If you are going to use a wheel for the next step, you probably should get a num
 Or using [a wheel](https://www.lfd.uci.edu/~gohlke/pythonlibs/#gdal) with `pip install <gdal file>.whl`
 5. After that install all the requirements   
 `pip install -r requirements.txt`  
+You may be required to set an environment variable GDAL_VERSION  
+`export GDAL_VERSION=<gdal version>` (for Windows `set GDAL_VERSION=<gdal version>`)
 6. Build UI files  
 Launch `scripts/buildUI.sh` (or `scripts/buildUI.bat`) 
 7. Launch the app  
